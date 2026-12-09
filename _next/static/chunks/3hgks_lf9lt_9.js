@@ -1,0 +1,3 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,66065,a=>{"use strict";(a.i(47167)).default.env.NEXT_PUBLIC_SITE_URL;let b="abdulmusawwir_786@hotmail.com",c="255782681781";a.s(["E",0,b,"V",0,c,"n",0,a=>`mailto:${b}?subject=${encodeURIComponent(a)}`,"v",0,(a,b)=>`https://wa.me/${c}?text=${encodeURIComponent(`${a}
+
+Source: ${b}`)}`])}]);
