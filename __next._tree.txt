@@ -2,4 +2,4 @@
 :HL["/fonts/manrope.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/cormorant-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"nGrBOJ5xjHnQCStdD78d7","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"ERD_moeyymRPROR4EG3AG","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
