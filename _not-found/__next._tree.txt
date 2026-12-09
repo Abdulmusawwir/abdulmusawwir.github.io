@@ -1,6 +1,6 @@
-:HL["/_next/static/chunks/0igec14_w9ze-.css","style"]
+:HL["/_next/static/chunks/34ahzvudcluap.css","style"]
 :HL["/fonts/manrope.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 :HL["/fonts/cormorant-normal.woff2","font",{"crossOrigin":"anonymous","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"kslD3EejCZ72bp44-6iv-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"XojwZjX33umidCf24BqtM","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
